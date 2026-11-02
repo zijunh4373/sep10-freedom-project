@@ -1,3 +1,12 @@
+# Content
+Topic: **X**
+
+## Overview/Introduction/Context
+* Text
+* Text
+
+## Part A: existing technology
+
 ##### Software
 
 * **Video Assistant Referee (VAR) System**
@@ -38,3 +47,12 @@
   * The system helps commentators explain why a decision is being reviewed.
   * It can automatically create graphics for television broadcasts and stadium screens.
   * [FIFA VAR Information System](https://inside.fifa.com/innovation/womens-world-cup-2023/video-assistant-referee-var)
+
+##### Hardware
+* Tech
+  * Detail
+  * [image text](image URL)
+
+## Part B: possible future technology
+* Idea
+  * Detail
