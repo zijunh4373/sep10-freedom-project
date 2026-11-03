@@ -49,9 +49,56 @@ Topic: **X**
   * [FIFA VAR Information System](https://inside.fifa.com/innovation/womens-world-cup-2023/video-assistant-referee-var)
 
 ##### Hardware
-* Tech
-  * Detail
-  * [image text](image URL)
+
+* **High-Speed VAR Cameras**
+  * These cameras capture soccer matches from multiple angles so VAR officials can review important moments.
+  * They allow officials to pause, rewind, and examine footage to help make decisions.
+  * Full VAR systems use at least four cameras, while VAR Light uses four to eight cameras.
+  * These cameras are installed around the stadium to capture different views of the field.
+  * [Image of VAR Cameras](https://inside.fifa.com/en/innovation/standards/video-assistant-referee)
+
+* **VAR Review Monitors**
+  * These monitors are located inside the Video Operation Room (VOR).
+  * VAR officials use them to watch replays and examine different camera angles.
+  * They allow officials to inspect possible fouls, penalties, goals, and red-card incidents.
+  * Replay operators can control the footage and provide different views of an incident.
+  * [Image of VAR Review Technology](https://inside.fifa.com/en/innovation/standards/video-assistant-referee)
+
+* **Referee Review Screen**
+  * This screen is placed near the soccer field in an area called the Referee Review Area (RRA).
+  * The main referee can use it to watch replays when an on-field review is necessary.
+  * It allows the referee to examine an incident before making a final decision.
+  * The referee still has the responsibility of making the final decision.
+  * [Image of Referee Review Area](https://inside.fifa.com/en/innovation/standards/video-assistant-referee)
+
+* **Goal-Line Technology Cameras**
+  * These cameras are installed around the stadium to monitor the goal areas.
+  * FIFA's goal-line technology system uses 14 high-speed cameras.
+  * The cameras track the position of the soccer ball to determine whether the entire ball has crossed the goal line.
+  * The system sends a signal to the referee within one second.
+  * This helps referees determine whether a goal should count.
+  * [Image of Goal-Line Technology](https://football-technology.fifa.com/innovation/innovating-the-game/goal-line-technology)
+
+* **Referee Smartwatch**
+  * Referees can wear a special watch that receives information from goal-line technology.
+  * The watch alerts the referee when the entire ball crosses the goal line.
+  * It uses a visual signal and vibration to notify the referee.
+  * This allows referees to receive important information without stopping to check a monitor.
+  * [Image of Goal-Line Technology](https://legal.fifa.com/innovation/world-cup-2022/goal-line-technology)
+
+* **Referee Communication Headsets**
+  * Referees and assistant referees use communication equipment to speak with each other during matches.
+  * VAR officials can also communicate with the main referee through the match officials' communication system.
+  * This allows officials to share information about incidents happening on the field.
+  * It helps referees communicate without needing to meet in person during the match.
+  * [Image of Referee Communication Technology](https://football-technology.fifa.com/innovation/standards/video-assistant-referee/var-iaap-technology)
+
+* **Video Operation Room (VOR) Equipment**
+  * The VOR is a dedicated room or facility where VAR officials work during a match.
+  * It contains monitors, replay equipment, computers, and communication systems.
+  * VAR officials use this equipment to review footage and communicate with the referee.
+  * The room needs reliable internet and data connections to receive video feeds from the stadium cameras.
+  * [Image of VAR Technology](https://inside.fifa.com/en/innovation/standards/video-assistant-referee)
 
 ## Part B: possible future technology
 * Idea
