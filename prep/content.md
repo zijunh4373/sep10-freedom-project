@@ -1,9 +1,11 @@
 # Content
-Topic: **X**
+Topic: **Technology in Soccer**
 
 ## Overview/Introduction/Context
-* Text
-* Text
+* Soccer is one of the most popular sports in the world, played and watched by millions of people. Over time, technology has become an important part of the sport, especially when it comes to refereeing and making decisions during matches.
+
+* In the past, referees mainly depended on their own eyesight and the assistance of other officials to make decisions. However, mistakes could happen because of the speed of the game and how difficult it can be to see certain incidents.
+* For my project, I will explore the existing technologies used in soccer officiating, how they work, their advantages and disadvantages, and possible innovations that could improve refereeing in the future.
 
 ## Part A: existing technology
 
