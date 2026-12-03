@@ -108,3 +108,9 @@ Topic: **Technology in Soccer**
 
 * **OFFSIDE GLASSES**
   * The assistant referee will have a pair of glasses that's able to see a invisible line that is operated by another referee that is constantly monitored on the last defender to keep a constant check on offsides.
+
+  * **3D HOLOGRAPHIC MATCH VIEWING**
+  * Stadiums could use advanced 3D projection technology to allow spectators to watch a holographic recreation of the soccer match from different perspectives. Fans could view important moments, goals, and player movements in 3D, making it feel as if they are watching the action directly on the field. This could provide a more immersive viewing experience for spectators.
+
+  * **AI REFEREE CONSULTANT**
+  * An artificial intelligence system could monitor the match and provide suggestions to the referee when possible fouls, handballs, offsides, or other rule violations occur. Instead of making decisions or controlling the game, the AI would act as an assistant by offering its analysis and recommendations. The on-field referee would always have the final authority to accept or reject the AI's suggestions.
