@@ -103,5 +103,8 @@ Topic: **Technology in Soccer**
   * [Image of VAR Technology](https://inside.fifa.com/en/innovation/standards/video-assistant-referee)
 
 ## Part B: possible future technology
-* Idea
-  * Detail
+* **HOLOGRAPHIC VAR SYSTEM**
+  * Instead of watching replays on regular monitors, referees could use a holographic display to view a 3D recreation of important moments. This would allow them to examine player positions, ball movement, and possible fouls from different angles.
+
+* **OFFSIDE GLASSES**
+  * The assistant referee will have a pair of glasses that's able to see a invisible line that is operated by another referee that is constantly monitored on the last defender to keep a constant check on offsides.
