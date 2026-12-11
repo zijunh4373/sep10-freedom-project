@@ -8,7 +8,7 @@ Topic: **Technology in Soccer**
 * For my project, I will explore the existing technologies used in soccer officiating, how they work, their advantages and disadvantages, and possible innovations that could improve refereeing in the future.
 
 ## Part A: existing technology
-# Existing technology: software and hardware
+# Today's game existing technology: software and hardware
 ##### Software
 
 * **Video Assistant Referee (VAR) System**
@@ -103,6 +103,7 @@ Topic: **Technology in Soccer**
 ![VAR control room](https://thatsallsport.com/wp-content/uploads/2023/07/VAR.jpg)
 
 ## Part B: possible future technology
+# Tomorrow's game futre technology
 * **HOLOGRAPHIC VAR SYSTEM**
   * Instead of watching replays on regular monitors, referees could use a holographic display to view a 3D recreation of important moments. This would allow them to examine player positions, ball movement, and possible fouls from different angles.
 ![VAR hologram control room](https://tse4.mm.bing.net/th/id/OIP.enMJ5g3t-AZhQBf1OlJlkAHaH0?r=0&rs=1&pid=ImgDetMain&o=7&rm=3)
