@@ -25,7 +25,7 @@ Topic: **Technology in Soccer**
   * **Hardware/software compatibility:** VAR requires broadcast cameras, video monitors, replay equipment, and communication systems. It is not a regular phone or computer application.
   * **Technology provider:** Hawk-Eye Innovations has provided VAR technology for FIFA competitions.
   * [FIFA VAR Technology](https://inside.fifa.com/en/innovation/standards/video-assistant-referee)
-  * [Image of VAR technology](https://inside.fifa.com/innovation/womens-world-cup-2023/video-assistant-referee-var)
+  ![VAR control room]([https://thatsallsport.com/wp-content/uploads/2023/07/VAR.jpg](https://images.daznservices.com/di/library/DAZN_News/4b/d0/cose-e-come-funziona-il-var_1jpvyi3h29nlyzwodyv80pph1.png?t=-1995948229&quality=60&h=450))
 
 * **VAR Light**
   * VAR Light is a simplified version of the regular VAR system.
