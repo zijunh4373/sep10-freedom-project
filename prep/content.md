@@ -105,12 +105,14 @@ Topic: **Technology in Soccer**
 ## Part B: possible future technology
 * **HOLOGRAPHIC VAR SYSTEM**
   * Instead of watching replays on regular monitors, referees could use a holographic display to view a 3D recreation of important moments. This would allow them to examine player positions, ball movement, and possible fouls from different angles.
+![VAR hologram control room](https://tse4.mm.bing.net/th/id/OIP.enMJ5g3t-AZhQBf1OlJlkAHaH0?r=0&rs=1&pid=ImgDetMain&o=7&rm=3)
 
 * **OFFSIDE GLASSES**
   * The assistant referee will have a pair of glasses that's able to see a invisible line that is operated by another referee that is constantly monitored on the last defender to keep a constant check on offsides.
 
   * **3D HOLOGRAPHIC MATCH VIEWING**
   * Stadiums could use advanced 3D projection technology to allow spectators to watch a holographic recreation of the soccer match from different perspectives. Fans could view important moments, goals, and player movements in 3D, making it feel as if they are watching the action directly on the field. This could provide a more immersive viewing experience for spectators.
+  ![3D match viewing](https://thumbs.dreamstime.com/b/immersive-futuristic-sports-betting-experience-holographic-stadium-display-mobile-app-integration-immersive-futuristic-323406720.jpg)
 
   * **AI REFEREE CONSULTANT**
   * An artificial intelligence system could monitor the match and provide suggestions to the referee when possible fouls, handballs, offsides, or other rule violations occur. Instead of making decisions or controlling the game, the AI would act as an assistant by offering its analysis and recommendations. The on-field referee would always have the final authority to accept or reject the AI's suggestions.
