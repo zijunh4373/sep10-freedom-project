@@ -8,7 +8,7 @@ Topic: **Technology in Soccer**
 * For my project, I will explore the existing technologies used in soccer officiating, how they work, their advantages and disadvantages, and possible innovations that could improve refereeing in the future.
 
 ## Part A: existing technology
-
+# Existing technology: software and hardware
 ##### Software
 
 * **Video Assistant Referee (VAR) System**
