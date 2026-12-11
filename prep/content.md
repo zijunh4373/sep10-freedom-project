@@ -100,7 +100,7 @@ Topic: **Technology in Soccer**
   * It contains monitors, replay equipment, computers, and communication systems.
   * VAR officials use this equipment to review footage and communicate with the referee.
   * The room needs reliable internet and data connections to receive video feeds from the stadium cameras.
-  * [Image of VAR Technology](https://inside.fifa.com/en/innovation/standards/video-assistant-referee)
+![VAR control room](https://thatsallsport.com/wp-content/uploads/2023/07/VAR.jpg)
 
 ## Part B: possible future technology
 * **HOLOGRAPHIC VAR SYSTEM**
