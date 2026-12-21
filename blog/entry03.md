@@ -1,5 +1,5 @@
 # Blog Entry 3: Developing Future Technology in Soccer
-
+12/14/26
 ## Content: Brainstorming Part B
 
 Since my previous blog entry, I have finished researching and developing Part B of my Freedom Project. While Part A focused on existing technology used in soccer, Part B focuses on possible future inventions that could improve the sport.
@@ -50,6 +50,25 @@ I started by brainstorming possible future technologies that could improve socce
 
 After developing Part B, I worked on finalizing my content by organizing the different sections, improving the formatting, and adding images. This helped prepare my information for the next stage of my project, which is presenting it through my website.
 
+
+## Skills
+
+Since my previous blog entry, I have continued developing several skills through my Freedom Project.
+
+**1. Creativity**
+
+I improved my creativity by brainstorming possible inventions for the future of soccer. Instead of only researching technology that already exists, I had to think about how current systems could be improved or changed. Coming up with ideas such as Offside Glasses and 3D Holographic Match Viewing.
+**2. Organization Skills**
+
+I continued improving my organization skills by arranging my content into clear sections. I separated existing technology from future technology and made sure that each invention had its own explanation. 
+
+**3. Research Skills**
+
+I developed my research skills by using information about existing soccer technology as a foundation for my future ideas. Understanding how systems like VAR and Goal-Line Technology work helped me think of possible improvements and new inventions.
+
+## Conclusion
+
+Overall, completing Part B helped me explore how technology could continue changing soccer in the future. I was able to develop four different ideas that focus on improving refereeing and the spectator experience. I also learned how important it is to organize and format information before putting it onto a website. Compared to my previous blog entry, I have made progress by moving from researching existing technology to developing future ideas and preparing my content for the final website.
 
 
 
