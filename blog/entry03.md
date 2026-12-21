@@ -15,6 +15,40 @@ After developing my ideas, I decided on four future technologies:
 
 I chose these ideas because they explore different ways technology could improve soccer. Some focus on helping referees make decisions, while others focus on improving the experience for spectators.
 
+## Finalizing My Content
+
+After brainstorming Part B, I worked on organizing and finalizing the content for my Freedom Project website. I wanted the information to be clear and easy for visitors to understand.
+
+I organized my website into different sections:
+
+- **Overview:** Introduces the topic of technology in soccer and explains its importance.
+- **Today's Game: Existing Soccer Technology:** Explains current technology used in soccer, including VAR, Goal-Line Technology, and Semi-Automated Offside Technology. I separated this section into software and hardware.
+- **Tomorrow's Game: Future Soccer Technology:** Introduces my four future technology ideas and explains how each one could potentially change soccer.
+
+I also worked on making the formatting consistent throughout my content. I organized the headings, paragraphs, bullet points, and images so that the different sections would be easier to follow.
+
+Another part of finalizing my content was adding image URLs to help illustrate the technologies I was describing. I checked the images in the GitHub preview to make sure they appeared correctly.
+
+Overall, organizing my content helped me turn my research and ideas into information that could be presented on my website.
+
+## Sources
+
+During my Freedom Project, I used FIFA's website to research existing soccer technology, especially VAR and Goal-Line Technology.
+
+Some of the sources I used include:
+
+- [FIFA: Video Assistant Referee Technology](https://inside.fifa.com/en/innovation/standards/video-assistant-referee)
+- [FIFA: Goal-Line Technology](https://football-technology.fifa.com/innovation/innovating-the-game/goal-line-technology)
+
+These sources helped me understand current soccer technology, which gave me a better foundation for brainstorming possible future inventions. My Part B ideas are future concepts rather than technologies that these sources claim already exist.
+
+## Engineering Design Process (EDP)
+
+During this stage of the Engineering Design Process, I focused on developing ideas and organizing the information for my project.
+
+I started by brainstorming possible future technologies that could improve soccer. I then developed four ideas and explained how each one could work and what purpose it would serve.
+
+After developing Part B, I worked on finalizing my content by organizing the different sections, improving the formatting, and adding images. This helped prepare my information for the next stage of my project, which is presenting it through my website.
 
 
 
